@@ -1,0 +1,12 @@
+{
+    "name": "whatsapp-api",
+    "version": "1.0.0",
+    "description": "Servidor WhatsApp API usando whatsapp-web.js",
+    "main": "whatsapp-server.js",
+    "scripts": {
+        "dev": "nodemon resources/js/whatsapp-server.js"
+    }
+}
+
+
+
